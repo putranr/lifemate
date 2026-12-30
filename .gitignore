@@ -1,0 +1,121 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Python environments and cache
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Cloudflare local state
+.wrangler/
+**/.wrangler/
+
+# Flutter and Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/build/
+**/.packages
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Backups and archives
+backups/
+**/backups/
+*.zip
+*.bak
+*.backup
+*.old
+
+# Local test data and generated artifacts
+test-data/
+test_artifacts/
+**/test_artifacts/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Cloudflare generated dependencies
+backend/python_modules/
+
+# Temporary Wrangler configuration
+backend/.wrangler*.jsonc
+
+# Backup files with timestamp suffixes
+**/*.backup-*
+**/*.backup_*
+**/*.bak-*
+**/*.bak_*
+**/*_backup_*
+**/*_backup.*
+
+# Temporary and diagnostic files
+**/*.diag.jsonc
+**/*.tmp
+
+# LifeMate local test files and generated metadata
+backend/scan_test.pdf
+backend/scan_test_image.png
+backend/src/*.egg-info/
+backend/*.pre-*-backup
+backend/src/*.pre-*-backup
+backend/*.pre-*
+backend/src/*.pre-*
+mobile/$output
+mobile/-l.tsv
+mobile/lib/main.before-layout-fix.dart
+
+# Local Cloudflare Wrangler configurations
+backend/wrangler*.jsonc
+!backend/wrangler.example.jsonc
+
+# Development-only scripts and smoke tests
+backend/auth_bench/
+backend/src/auth_benchmark.py
+backend/src/health_test.py
+backend/src/ocr_smoke_test.py
+backend/src/proxy_smoke_test.mjs
+backend/audit_*.py
+backend/patch_*.py
+backend/create_scan_*.py
+backend/inspect_ai_extraction.py
+
+# Local document-dependent experiments
+backend/test_block_ai_extraction.py
+backend/test_block_chunking.py
+backend/test_chunk3_only.py
+backend/test_deadline_detector.py
+backend/test_docx_ai.py
+backend/test_docx_ai_chunked.py
+backend/test_docx_evidence.py
+backend/test_docx_grounded_extraction.py
+backend/test_evidence_mapper.py
+backend/test_evidence_validator.py
+backend/test_evidence_validator_v2.py
+backend/test_paragraph_chunking.py
+backend/test_unified_docx_extractor.py
+
+# Generated Python Workers dependencies
+/backend/src/vendor/
+
+# Legacy local Ollama prototype
+/backend/document_intelligence.py
+
+# Legacy local scan detection experiment
+/backend/test_scan_detection.py

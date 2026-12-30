@@ -1,0 +1,28 @@
+﻿{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "lifemate-api",
+  "main": "src/main.py",
+  "compatibility_date": "2026-11-02",
+  "compatibility_flags": ["python_workers"],
+  "ai": {
+    "binding": "AI",
+    "remote": true
+  },
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "YOUR_HYPERDRIVE_ID"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "DOCUMENTS_BUCKET",
+      "bucket_name": "YOUR_R2_BUCKET_NAME"
+    }
+  ],
+  "vars": {
+    "NEON_AUTH_JWKS_URL": "https://YOUR_NEON_AUTH_HOST/neondb/auth/.well-known/jwks.json",
+    "NEON_AUTH_ISSUER": "https://YOUR_NEON_AUTH_HOST",
+    "NEON_AUTH_AUDIENCE": "https://YOUR_NEON_AUTH_HOST"
+  }
+}
